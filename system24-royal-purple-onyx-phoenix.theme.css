@@ -1,0 +1,453 @@
+/*
+ * @name system24 (prototype)
+ * @description Royal Purple × Onyx System24 palette ported to Phoenix Mana tokens
+ * @author refact0r (palette)
+ * @mode dark
+ */
+:root {
+  --activity-timebar-progress-background: #c77dff;
+  --app-frame-background: #19141d;
+  --app-frame-border: #c77dff33;
+  --app-message-embed-secondary-text: #e4d2f2;
+  --background-accent: #261a2c;
+  --background-base-low: #111114;
+  --background-base-lower: #111114;
+  --background-base-lowest: #111114;
+  --background-brand: #c77dff;
+  --background-code: #19141d;
+  --background-code-addition: #3bb69333;
+  --background-code-deletion: #df7a9b33;
+  --background-feedback-critical: #df7a9b33;
+  --background-feedback-info: #35afc933;
+  --background-feedback-notification: #df7a9b;
+  --background-feedback-positive: #3bb69333;
+  --background-feedback-warning: #cbaa4b33;
+  --background-mod-muted: #c77dff1a;
+  --background-mod-normal: #261a2c;
+  --background-mod-strong: #38253f;
+  --background-mod-subtle: #c77dff1a;
+  --background-scrim: #000000b2;
+  --background-scrim-lightbox: #000000e6;
+  --background-secondary-alt: #19141d;
+  --background-surface-high: #19141d;
+  --background-surface-higher: #19141d;
+  --background-surface-highest: #19141d;
+  --badge-notification-background: #df7a9b;
+  --badge-primary-background: #c77dff;
+  --badge-primary-border: #c77dff;
+  --badge-primary-text: #111114;
+  --badge-rare-background: #c77dff3d;
+  --badge-rare-border-gradient-start: #c77dff;
+  --bg-surface-raised: #19141d;
+  --border-feedback-critical: #c77dff33;
+  --border-focus: #c77dff33;
+  --border-muted: #c77dff1a;
+  --border-normal: #c77dff33;
+  --border-strong: #c77dff33;
+  --border-subtle: #c77dff33;
+  --button-outline-brand-background-hover: #c77dff;
+  --button-outline-brand-border-active: #a020c0;
+  --button-outline-primary-text: #f5effa;
+  --card-background-default: #19141d;
+  --card-secondary-bg: #261a2c;
+  --channel-icon: #92809e;
+  --channel-text-area-placeholder: #62546d;
+  --channels-default: #92809e;
+  --channeltextarea-background: #c77dff33;
+  --chart-mono-3: #c77dff;
+  --chat-background-default: #19141d;
+  --chat-input-send-button-active-background: #c77dff;
+  --chat-text-muted: #62546d;
+  --checkbox-background-default: #261a2c;
+  --checkbox-background-hover: #38253f;
+  --checkbox-background-selected-default: #c77dff;
+  --checkbox-background-selected-hover: #a020c0;
+  --checkbox-border-active: #c77dff33;
+  --checkbox-border-default: #c77dff33;
+  --checkbox-border-hover: #c77dff33;
+  --checkbox-border-selected-default: #ffffff1a;
+  --checkbox-border-selected-hover: #ffffff1a;
+  --checkbox-icon-active: #111114;
+  --content-inventory-media-seekbar-container: #38253f;
+  --content-inventory-overlay-text-primary: #e4d2f2;
+  --content-inventory-overlay-text-secondary: #c2b0d0;
+  --control-brand-foreground: #c77dff;
+  --control-critical-primary-background-active: #ac4c6e;
+  --control-critical-primary-background-default: #ce6a8c;
+  --control-critical-primary-background-hover: #bd5b7d;
+  --control-critical-primary-border-active: #ffffff1a;
+  --control-critical-primary-border-default: #ffffff1a;
+  --control-critical-primary-border-hover: #ffffff1a;
+  --control-critical-primary-icon-active: #111114;
+  --control-critical-primary-icon-default: #111114;
+  --control-critical-primary-icon-hover: #111114;
+  --control-critical-primary-text-active: #111114;
+  --control-critical-primary-text-default: #111114;
+  --control-critical-primary-text-hover: #111114;
+  --control-critical-secondary-background-active: #62546d;
+  --control-critical-secondary-background-default: #261a2c;
+  --control-critical-secondary-background-hover: #38253f;
+  --control-critical-secondary-border-active: #c77dff1a;
+  --control-critical-secondary-border-default: #c77dff1a;
+  --control-critical-secondary-border-hover: #c77dff1a;
+  --control-critical-secondary-icon-active: #df7a9b;
+  --control-critical-secondary-icon-default: #df7a9b;
+  --control-critical-secondary-icon-hover: #df7a9b;
+  --control-critical-secondary-text-active: #df7a9b;
+  --control-critical-secondary-text-default: #df7a9b;
+  --control-critical-secondary-text-hover: #df7a9b;
+  --control-expressive-background-active: #c2b0d0;
+  --control-expressive-background-default: #f5effa;
+  --control-expressive-background-hover: #e4d2f2;
+  --control-expressive-border-active: #ffffff1a;
+  --control-expressive-border-default: #ffffff1a;
+  --control-expressive-border-hover: #ffffff1a;
+  --control-expressive-icon-active: #111114;
+  --control-expressive-icon-default: #111114;
+  --control-expressive-icon-hover: #111114;
+  --control-expressive-text-active: #111114;
+  --control-expressive-text-default: #111114;
+  --control-expressive-text-hover: #111114;
+  --control-icon-only-background-active: #c77dff33;
+  --control-icon-only-background-hover: #c77dff1a;
+  --control-icon-only-border-active: #c77dff1a;
+  --control-icon-only-border-hover: #c77dff1a;
+  --control-icon-only-icon-active: #c2b0d0;
+  --control-icon-only-icon-default: #92809e;
+  --control-icon-only-icon-hover: #c2b0d0;
+  --control-overlay-primary-background-active: #c2b0d0;
+  --control-overlay-primary-background-default: #f5effa;
+  --control-overlay-primary-background-hover: #e4d2f2;
+  --control-overlay-primary-border-active: #ffffff1a;
+  --control-overlay-primary-border-default: #ffffff1a;
+  --control-overlay-primary-border-hover: #ffffff1a;
+  --control-overlay-primary-icon-active: #111114;
+  --control-overlay-primary-icon-default: #111114;
+  --control-overlay-primary-icon-hover: #111114;
+  --control-overlay-primary-text-active: #111114;
+  --control-overlay-primary-text-default: #111114;
+  --control-overlay-primary-text-hover: #111114;
+  --control-overlay-secondary-background-active: #00000066;
+  --control-overlay-secondary-background-default: #00000080;
+  --control-overlay-secondary-background-hover: #00000099;
+  --control-overlay-secondary-border-active: #c77dff1a;
+  --control-overlay-secondary-border-default: #c77dff1a;
+  --control-overlay-secondary-border-hover: #c77dff1a;
+  --control-overlay-secondary-icon-active: #c2b0d0;
+  --control-overlay-secondary-icon-default: #c2b0d0;
+  --control-overlay-secondary-icon-hover: #c2b0d0;
+  --control-overlay-secondary-text-active: #c2b0d0;
+  --control-overlay-secondary-text-default: #c2b0d0;
+  --control-overlay-secondary-text-hover: #c2b0d0;
+  --control-primary-background-active: #800080;
+  --control-primary-background-default: #a020c0;
+  --control-primary-background-hover: #9010a8;
+  --control-primary-border-active: #ffffff1a;
+  --control-primary-border-default: #ffffff1a;
+  --control-primary-border-hover: #ffffff1a;
+  --control-primary-icon-active: #111114;
+  --control-primary-icon-default: #111114;
+  --control-primary-icon-hover: #111114;
+  --control-primary-text-active: #111114;
+  --control-primary-text-default: #111114;
+  --control-primary-text-hover: #111114;
+  --control-secondary-background-active: #62546d;
+  --control-secondary-background-default: #261a2c;
+  --control-secondary-background-hover: #38253f;
+  --control-secondary-border-active: #c77dff1a;
+  --control-secondary-border-default: #c77dff1a;
+  --control-secondary-border-hover: #c77dff1a;
+  --control-secondary-icon-active: #c2b0d0;
+  --control-secondary-icon-default: #c2b0d0;
+  --control-secondary-icon-hover: #c2b0d0;
+  --control-secondary-text-active: #c2b0d0;
+  --control-secondary-text-default: #c2b0d0;
+  --control-secondary-text-hover: #c2b0d0;
+  --datepicker-range-background-default: #c77dff66;
+  --datepicker-range-background-hover: #c77dff99;
+  --expressive-gradient-blue-start: #c77dff73;
+  --gradient-progress-pill-background: #62546d;
+  --home-background: #111114;
+  --icon-default: #92809e;
+  --icon-feedback-critical: #f089aa;
+  --icon-feedback-info: #49bfd9;
+  --icon-feedback-positive: #4fc6a2;
+  --icon-feedback-warning: #dcba5c;
+  --icon-link: #92809e;
+  --icon-muted: #92809e;
+  --icon-status-dnd: #df7a9b;
+  --icon-status-idle: #cbaa4b;
+  --icon-status-offline: #92809e;
+  --icon-status-online: #3bb693;
+  --icon-strong: #c2b0d0;
+  --icon-subtle: #92809e;
+  --icon-voice-muted: #df7a9b;
+  --input-background-default: #19141d;
+  --input-background-error-default: #df7a9b19;
+  --input-border-active: #c77dff;
+  --input-border-default: #c77dff1a;
+  --input-border-error-default: #df7a9b;
+  --input-border-hover: #c77dff33;
+  --input-placeholder-text-default: #62546d;
+  --input-text-default: #c2b0d0;
+  --input-text-error-default: #c2b0d0;
+  --interactive-accent-background-hover: #c77dff;
+  --interactive-accent-background-selected: #c77dff;
+  --interactive-background-active: #c77dff33;
+  --interactive-background-hover: #c77dff1a;
+  --interactive-background-selected: #c77dff33;
+  --interactive-icon-active: #c2b0d0;
+  --interactive-icon-default: #92809e;
+  --interactive-icon-hover: #c2b0d0;
+  --interactive-muted: #62546d;
+  --interactive-text-active: #c2b0d0;
+  --interactive-text-default: #92809e;
+  --interactive-text-hover: #c2b0d0;
+  --mention-background: #c77dff19;
+  --mention-foreground: #e0b8ff;
+  --message-background-hover: #c77dff1a;
+  --message-highlight-background-default: #c77dff29;
+  --message-highlight-background-hover: #c77dff1f;
+  --mobile-legacy-button-secondary-border-default: #c77dff;
+  --mobile-voice-message-recording-lock-background-active: #c77dff;
+  --modal-background: #111114;
+  --modal-footer-background: #111114;
+  --nitro-tab-gradient-inner-ring: #c77dff80;
+  --nitro-tab-gradient-outer-ring: #c77dff00;
+  --notice-background-critical: #19141d;
+  --notice-background-info: #1aa0b9;
+  --notice-background-positive: #24a684;
+  --notice-background-warning: #bb9b39;
+  --notice-text-critical: #111114;
+  --notice-text-info: #111114;
+  --notice-text-positive: #111114;
+  --notice-text-warning: #111114;
+  --polls-victor-fill: #3bb69319;
+  --polls-voted-fill: #c77dff19;
+  --progressbar-indicator-background: #c77dff;
+  --progressbar-track-background: #261a2c;
+  --quest-home-tab-gradient-blurple-center: #c77dff;
+  --quest-home-tab-gradient-blurple-inner: #c77dff80;
+  --quest-home-tab-gradient-blurple-outer: #c77dff00;
+  --quest-home-tab-gradient-indigo-center: #c77dff;
+  --radio-background-active: #38253f;
+  --radio-background-default: #261a2c;
+  --radio-background-hover: #38253f;
+  --radio-background-selected-default: #c77dff;
+  --radio-background-selected-hover: #a020c0;
+  --radio-border-active: #c77dff33;
+  --radio-border-default: #c77dff33;
+  --radio-border-hover: #c77dff33;
+  --radio-border-selected-default: #ffffff1a;
+  --radio-border-selected-hover: #ffffff1a;
+  --radio-foreground-active: #c77dff;
+  --radio-thumb-background-active: #111114;
+  --reaction-background-active: #c77dff33;
+  --reaction-background-default: #c77dff1a;
+  --reaction-background-hover: #c77dff33;
+  --reaction-background-reacted-default: #c77dff33;
+  --reaction-background-reacted-hover: #c77dff4d;
+  --reaction-border-active: #c77dff33;
+  --reaction-border-default: #c77dff1a;
+  --reaction-border-hover: #c77dff1a;
+  --reaction-border-reacted-default: #c77dff;
+  --reaction-text-active: #e4d2f2;
+  --reaction-text-default: #c2b0d0;
+  --reaction-text-hover: #e4d2f2;
+  --reaction-text-reacted-default: #f5effa;
+  --redesign-input-control-selected: #c77dff;
+  --scrollbar-auto-thumb: #38253f;
+  --scrollbar-auto-track: #00000000;
+  --scrollbar-thin-thumb: #38253f;
+  --scrollbar-thin-track: #00000000;
+  --slider-indicator-background: #c77dff;
+  --slider-track-background: #261a2c;
+  --spine-default: #62546d;
+  --standard-tab-gradient-center: #c77dff;
+  --standard-tab-gradient-inner-ring: #c77dff80;
+  --standard-tab-gradient-outer-ring: #c77dff00;
+  --status-danger: #df7a9b;
+  --status-online: #3bb693;
+  --status-positive: #3bb693;
+  --status-positive-background: #3bb693;
+  --status-speaking: #3bb693;
+  --status-warning: #cbaa4b;
+  --switch-background-default: #261a2c;
+  --switch-background-hover: #261a2c;
+  --switch-background-selected-default: #c77dff;
+  --switch-background-selected-hover: #c77dff;
+  --switch-border-default: #c77dff33;
+  --switch-border-hover: #c77dff;
+  --switch-border-selected-default: #c77dff1a;
+  --switch-border-selected-hover: #c77dff;
+  --switch-thumb-background-default: #ffffff;
+  --switch-thumb-background-selected-default: #ffffff;
+  --switch-thumb-icon-active: #c77dff;
+  --text-brand: #e0b8ff;
+  --text-default: #c2b0d0;
+  --text-feedback-critical: #f089aa;
+  --text-feedback-info: #e0b8ff;
+  --text-feedback-positive: #4fc6a2;
+  --text-feedback-warning: #dcba5c;
+  --text-link: #e0b8ff;
+  --text-muted: #92809e;
+  --text-overlay-light: #111114;
+  --text-status-dnd: #df7a9b;
+  --text-status-idle: #cbaa4b;
+  --text-status-offline: #92809e;
+  --text-status-online: #3bb693;
+  --text-strong: #e4d2f2;
+  --text-subtle: #92809e;
+  --textbox-markdown-syntax: #92809e;
+  --togglebutton-background-selected: #c77dff29;
+  --togglebutton-background-selected-hover: #c77dff3d;
+  --togglebutton-border-active: #c77dffd6;
+  --togglebutton-border-selected: #c77dff;
+  --user-profile-background-hover: #c77dff1a;
+  --user-profile-border: #c77dff33;
+  --user-profile-note-background-focus: #111114;
+  --user-profile-overlay-background: #111114;
+  --user-profile-overlay-background-hover: #c77dff1a;
+  --user-profile-toolbar-background: #19141d;
+  --user-profile-toolbar-border: #c77dff33;
+  --white: #111114;
+}
+
+/* The palette the element rules use, under names no token has. */
+:root {
+  --system24-text-0: #111114;
+  --system24-text-1: #f5effa;
+  --system24-text-3: #c2b0d0;
+  --system24-text-5: #62546d;
+  --system24-bg-3: #19141d;
+  --system24-bg-4: #111114;
+  --system24-border: #c77dff33;
+  --system24-accent-2: #c77dff;
+  --system24-accent-3: #a020c0;
+  --system24-accent-4: #9010a8;
+}
+
+/* The element rules. */
+/* Inter for Discord's interface; retain a native monospace face for code. */
+@font-face { font-family: "gg sans"; src: local("Inter"); }
+@font-face { font-family: "ABC Ginto Nord"; src: local("Inter"); }
+@font-face { font-family: "ABC Ginto Discord Nord"; src: local("Inter"); }
+
+/* Window backdrop: in system24 the gaps are the panels' own color, so only the borders separate them. */
+#workspace { background: var(--system24-bg-4); }
+
+/* The panel look: every region is its own square panel with a 2px outline that turns accent under the pointer. */
+#rail-nav > #rail,
+#sidebar-nav,
+#user-panels,
+#member-list-aside,
+#friends-tab-panel,
+#friends-active-now,
+#dm-profile-aside,
+#channel-header,
+#friends-header,
+#title-bar #inbox {
+  background: var(--system24-bg-4);
+  border: 2px solid var(--system24-border);
+  border-radius: 0;
+}
+#rail-nav > #rail:hover,
+#sidebar-nav:hover,
+#user-panels:hover,
+#member-list-aside:hover,
+#friends-tab-panel:hover,
+#friends-active-now:hover,
+#dm-profile-aside:hover,
+#channel-header:hover,
+#friends-header:hover {
+  border-color: var(--system24-accent-2);
+}
+
+/* Square corners on everything else that is painted as a box (buttons, inputs, rows, badges, status dots): system24's "unrounding". */
+#root::box { border-radius: 0; }
+
+/* Empty the title bar (title, back/forward, help). The inbox button stays and becomes the right end of the channel header: the header stops 49px short with no right border, and the inbox button is a 49px panel with no left border placed there. (It cannot sit on top of a full-width header: the title bar is painted before the header, so the header would cover it.) */
+#title-bar > div:nth-child(2), #title-bar > div:nth-child(3), #title-bar #help-link { display: none; }
+/* Its top is the body's (the title bar's height less the body's 20px pull, below), so it meets the header at any zoom. */
+#title-bar > div:nth-child(4) { top: 100%; margin-top: -20px; right: 12px; height: 49px; }
+#title-bar #inbox { border-left-width: 0; width: 49px; height: 49px; }
+#channel-header, #friends-header { border-right-width: 0; margin-right: 49px; }
+
+/* 12px around everything and between the rail and the rest. The title bar's 32px slot cannot be resized, so the body is pulled up under it to leave a 12px strip. */
+#app-body { padding-left: 12px; padding-right: 12px; padding-bottom: 12px; gap: 12px; margin-top: -20px; }
+
+/* Server rail. Its slot ends 60px above the window bottom and cannot be made taller, so the panel is drawn on the inner element and stops 12px above the user panel. 24px at the top keeps the first icon clear of the traffic lights. */
+#rail-nav { padding-bottom: 13px; }
+#rail-nav > #rail { padding-top: 24px; }
+
+/* The fade Discord draws at the bottom of the rail. */
+#rail-nav > div:nth-child(4) { display: none; }
+
+/* Channel sidebar. The unnamed frame around it loses Discord's own top-left border and gets room below for the user panel (59.5px, the input's height too, so the bottoms line up) and the 12px gap, and 12px to its right. */
+#app-body > div:nth-child(2) > div:nth-child(2) > div:nth-child(1) { border-width: 0; border-radius: 0; padding-bottom: 71.5px; margin-right: 12px; }
+
+/* The channel list's width is whatever the user dragged it to; it is remembered as `sidebar` for the user panel's rule. */
+#sidebar-nav { measure-width: sidebar; }
+#sidebar-nav > #channels { padding-bottom: 0; }
+
+/* At the top of the list the header row is the fourth layer; this removes Discord's own light line along its top. */
+#sidebar-nav > div > div:nth-child(4) { border-top-width: 0; }
+
+/* User panel: under the rail and the channel list. Its width is 72 rail + 12 gap + the sidebar. */
+#user-panels { left: 12px; bottom: 12px; width: sidebar+84; }
+#user-panels > div:nth-child(1) { display: none; }
+
+/* Content area: the two wrappers that painted one flat background become transparent, and the column holding the header and the chat row gets the 12px between them. */
+#app-body > div > div:not([id]):nth-child(1) { background: transparent; border-width: 0; }
+#app-body > div > div:not([id]):nth-child(1) > div:not([id]):nth-child(1) { background: transparent; gap: 12px; }
+
+/* The member list and the DM profile stand 12px off the chat. */
+#side-panel-members, #side-panel-dm-profile { margin-left: 12px; }
+
+/* Chat and input as two panels (system24's "separated" chat bar). chat-pane is a column: the message list (child 2) becomes one panel and the input's wrapper (child 3), which Discord pulls 16px up over the list, sits 12px below it. Neither has an ID, so neither can have a hover border. */
+#chat-pane > div:nth-child(2) { background: var(--system24-bg-4); border: 2px solid var(--system24-border); }
+#chat-pane > div:nth-child(3) { margin-top: 12px; }
+
+/* The message list ends 40px above its bottom to clear the overlapping input and the typing row; with the input outside, the typing row (24px) and a little air are enough. (A Mana layout node, not a container.) */
+#chat-rows > node:nth-child(1) { padding-bottom: 28px; }
+#composer-area { padding: 0; }
+#composer-area > div:nth-child(4) { background: var(--system24-bg-4); border: 2px solid var(--system24-border); border-radius: 0; }
+#composer-area > div:nth-child(4) > div:nth-child(2) { background: var(--system24-bg-4); border-radius: 0; }
+/* Discord's own 1px outline just inside the panel's, which doubled up into a lighter line along its inner edge. */
+#composer-area > ColorLayer::box { border-width: 0; }
+
+/* "… is typing" sits on the input's top edge; it is moved up into the bottom of the message panel (12px gap, 2px border). Discord paints it from an overlay of its own (root-typing-cover), not from the empty slot it keeps for it in composer-area. */
+#typing-row { position: relative; top: -14px; }
+
+/* Friends page: header, people column and Active Now as panels. */
+#friends-main, #friends-main > div:nth-child(2) { background: transparent; }
+#friends-header { height: 49px; margin-bottom: 12px; }
+#friends-active-now { margin-left: 12px; }
+
+/* Panel labels: system24's names on the panels' top borders, each on a patch of the background that cuts the border line. Every rule is a rectangle of its own, so each says all of it. A label is painted with its panel's border: only a named panel that has one can carry it, which leaves out the message list and the input. The server rail has none either: the window's traffic lights sit on that corner. */
+#sidebar-nav::after { content: "channels"; top: -8px; left: 8px; padding: 0 4px; line-height: 16px; background: var(--system24-bg-4); color: var(--system24-text-5); font-family: "Inter"; font-size: 12px; font-weight: 500; }
+#user-panels::after { content: "user"; top: -8px; left: 8px; padding: 0 4px; line-height: 16px; background: var(--system24-bg-4); color: var(--system24-text-5); font-family: "Inter"; font-size: 12px; font-weight: 500; }
+#friends-header::after { content: "friends"; top: -8px; left: 8px; padding: 0 4px; line-height: 16px; background: var(--system24-bg-4); color: var(--system24-text-5); font-family: "Inter"; font-size: 12px; font-weight: 500; }
+#friends-tab-panel::after { content: "list"; top: -8px; left: 8px; padding: 0 4px; line-height: 16px; background: var(--system24-bg-4); color: var(--system24-text-5); font-family: "Inter"; font-size: 12px; font-weight: 500; }
+#friends-active-now::after { content: "activity"; top: -8px; left: 8px; padding: 0 4px; line-height: 16px; background: var(--system24-bg-4); color: var(--system24-text-5); font-family: "Inter"; font-size: 12px; font-weight: 500; }
+
+/* The frames around the channel list and around the content cut what is inside them at their edges, which is where the top row's panels begin. Their labels reach 10px above. */
+#app-body > div:nth-child(2) > div:nth-child(2) > div:nth-child(1), #app-body > div > div:not([id]):nth-child(1), #app-body > div > div:not([id]):nth-child(1) > div:not([id]):nth-child(1) { overflow: visible; }
+
+#channel-header::after { content: "channel"; top: -8px; left: 8px; padding: 0 4px; line-height: 16px; background: var(--system24-bg-4); color: var(--system24-text-5); font-family: "Inter"; font-size: 12px; font-weight: 500; }
+#member-list-aside::after { content: "members"; top: -8px; left: 8px; padding: 0 4px; line-height: 16px; background: var(--system24-bg-4); color: var(--system24-text-5); font-family: "Inter"; font-size: 12px; font-weight: 500; }
+#chat-pane::after { content: "chat"; top: -8px; left: 8px; padding: 0 4px; line-height: 16px; background: var(--system24-bg-4); color: var(--system24-text-5); font-family: "Inter"; font-size: 12px; font-weight: 500; }
+#composer-area::after { content: "input"; top: -8px; left: 8px; padding: 0 4px; line-height: 16px; background: var(--system24-bg-4); color: var(--system24-text-5); font-family: "Inter"; font-size: 12px; font-weight: 500; }
+
+/* APP tag in the member list and OFFICIAL tag in the DM list: accent with dark text. */
+#member-app-tag, #dm-official { background: var(--system24-accent-2); color: var(--system24-text-0); }
+#member-app-tag svg, #dm-official svg { color: var(--system24-text-0); }
+
+/* New-messages bar: a full-width accent strip 8px below the top of the chat, as in system24. */
+#new-messages-bar-controls { top: 8px; }
+#new-messages-bar-frame { background: var(--system24-accent-3); border-radius: 0; }
+#mark-as-read:hover { background: var(--system24-accent-4); }
+
+/* The theme's `white` is dark (it sits on accent fills). The server name over a banner uses it too and has to stay light. */
+#guild-header > div:nth-child(2) > div:nth-child(2) > div:nth-child(2) #mana-text { color: var(--system24-text-1); }
+#guild-header > div:nth-child(3) svg { color: var(--system24-text-1); }
