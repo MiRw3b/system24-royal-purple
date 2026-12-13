@@ -1,20 +1,38 @@
-/*
- * @name system24 (prototype)
- * @description Royal Purple × Onyx System24 palette ported to Phoenix Mana tokens
- * @author refact0r (palette)
+/**
+ * @name system24 (royal purple)
+ * @description a tui-style discord theme - royal purple onyx
+ * @author refact0r, modified by MiRw3b
+ * @version 0.1.0
+ * @source https://github.com/MiRw3b/system24-royal-purple
  * @mode dark
+ * @param bg_4 color #111114 background: panels
+ * @param bg_3 color #19141d background: secondary
+ * @param bg_2 color #261a2c background: buttons
+ * @param bg_1 color #38253f background: buttons, pressed
+ * @param text_1 color #f5effa text: brightest
+ * @param text_2 color #e4d2f2 text: headings
+ * @param text_3 color #c2b0d0 text: normal
+ * @param text_4 color #92809e text: icons and channels
+ * @param text_5 color #62546d text: muted
+ * @param border color #c77dff borders and hover
+ * @param accent_1 color #e0b8ff accent: links and text
+ * @param accent_2 color #c77dff accent: small elements
+ * @param accent_3 color #a020c0 accent: buttons
+ * @param accent_4 color #9010a8 accent: buttons, hovered
+ * @param accent_5 color #800080 accent: buttons, pressed
+ * @param labels switch on panel labels
  */
 :root {
-  --activity-timebar-progress-background: #c77dff;
-  --app-frame-background: #19141d;
-  --app-frame-border: #c77dff33;
-  --app-message-embed-secondary-text: #e4d2f2;
-  --background-accent: #261a2c;
-  --background-base-low: #111114;
-  --background-base-lower: #111114;
-  --background-base-lowest: #111114;
-  --background-brand: #c77dff;
-  --background-code: #19141d;
+  --activity-timebar-progress-background: var(--param-accent_2);
+  --app-frame-background: var(--param-bg_3);
+  --app-frame-border: var(--param-border)33;
+  --app-message-embed-secondary-text: var(--param-text_2);
+  --background-accent: var(--param-bg_2);
+  --background-base-low: var(--param-bg_4);
+  --background-base-lower: var(--param-bg_4);
+  --background-base-lowest: var(--param-bg_4);
+  --background-brand: var(--param-accent_2);
+  --background-code: var(--param-bg_3);
   --background-code-addition: #3bb69333;
   --background-code-deletion: #df7a9b33;
   --background-feedback-critical: #df7a9b33;
@@ -22,316 +40,316 @@
   --background-feedback-notification: #df7a9b;
   --background-feedback-positive: #3bb69333;
   --background-feedback-warning: #cbaa4b33;
-  --background-mod-muted: #c77dff1a;
-  --background-mod-normal: #261a2c;
-  --background-mod-strong: #38253f;
-  --background-mod-subtle: #c77dff1a;
+  --background-mod-muted: var(--param-border)1a;
+  --background-mod-normal: var(--param-bg_2);
+  --background-mod-strong: var(--param-bg_1);
+  --background-mod-subtle: var(--param-border)1a;
   --background-scrim: #000000b2;
   --background-scrim-lightbox: #000000e6;
-  --background-secondary-alt: #19141d;
-  --background-surface-high: #19141d;
-  --background-surface-higher: #19141d;
-  --background-surface-highest: #19141d;
+  --background-secondary-alt: var(--param-bg_3);
+  --background-surface-high: var(--param-bg_3);
+  --background-surface-higher: var(--param-bg_3);
+  --background-surface-highest: var(--param-bg_3);
   --badge-notification-background: #df7a9b;
-  --badge-primary-background: #c77dff;
-  --badge-primary-border: #c77dff;
-  --badge-primary-text: #111114;
-  --badge-rare-background: #c77dff3d;
-  --badge-rare-border-gradient-start: #c77dff;
-  --bg-surface-raised: #19141d;
-  --border-feedback-critical: #c77dff33;
-  --border-focus: #c77dff33;
-  --border-muted: #c77dff1a;
-  --border-normal: #c77dff33;
-  --border-strong: #c77dff33;
-  --border-subtle: #c77dff33;
-  --button-outline-brand-background-hover: #c77dff;
-  --button-outline-brand-border-active: #a020c0;
-  --button-outline-primary-text: #f5effa;
-  --card-background-default: #19141d;
-  --card-secondary-bg: #261a2c;
-  --channel-icon: #92809e;
-  --channel-text-area-placeholder: #62546d;
-  --channels-default: #92809e;
-  --channeltextarea-background: #c77dff33;
-  --chart-mono-3: #c77dff;
-  --chat-background-default: #19141d;
-  --chat-input-send-button-active-background: #c77dff;
-  --chat-text-muted: #62546d;
-  --checkbox-background-default: #261a2c;
-  --checkbox-background-hover: #38253f;
-  --checkbox-background-selected-default: #c77dff;
-  --checkbox-background-selected-hover: #a020c0;
-  --checkbox-border-active: #c77dff33;
-  --checkbox-border-default: #c77dff33;
-  --checkbox-border-hover: #c77dff33;
+  --badge-primary-background: var(--param-accent_2);
+  --badge-primary-border: var(--param-accent_2);
+  --badge-primary-text: var(--param-bg_4);
+  --badge-rare-background: var(--param-accent_2)3d;
+  --badge-rare-border-gradient-start: var(--param-accent_2);
+  --bg-surface-raised: var(--param-bg_3);
+  --border-feedback-critical: var(--param-border)33;
+  --border-focus: var(--param-border)33;
+  --border-muted: var(--param-border)1a;
+  --border-normal: var(--param-border)33;
+  --border-strong: var(--param-border)33;
+  --border-subtle: var(--param-border)33;
+  --button-outline-brand-background-hover: var(--param-accent_2);
+  --button-outline-brand-border-active: var(--param-accent_3);
+  --button-outline-primary-text: var(--param-text_1);
+  --card-background-default: var(--param-bg_3);
+  --card-secondary-bg: var(--param-bg_2);
+  --channel-icon: var(--param-text_4);
+  --channel-text-area-placeholder: var(--param-text_5);
+  --channels-default: var(--param-text_4);
+  --channeltextarea-background: var(--param-border)33;
+  --chart-mono-3: var(--param-accent_2);
+  --chat-background-default: var(--param-bg_3);
+  --chat-input-send-button-active-background: var(--param-accent_2);
+  --chat-text-muted: var(--param-text_5);
+  --checkbox-background-default: var(--param-bg_2);
+  --checkbox-background-hover: var(--param-bg_1);
+  --checkbox-background-selected-default: var(--param-accent_2);
+  --checkbox-background-selected-hover: var(--param-accent_3);
+  --checkbox-border-active: var(--param-border)33;
+  --checkbox-border-default: var(--param-border)33;
+  --checkbox-border-hover: var(--param-border)33;
   --checkbox-border-selected-default: #ffffff1a;
   --checkbox-border-selected-hover: #ffffff1a;
-  --checkbox-icon-active: #111114;
-  --content-inventory-media-seekbar-container: #38253f;
-  --content-inventory-overlay-text-primary: #e4d2f2;
-  --content-inventory-overlay-text-secondary: #c2b0d0;
-  --control-brand-foreground: #c77dff;
+  --checkbox-icon-active: var(--param-bg_4);
+  --content-inventory-media-seekbar-container: var(--param-bg_1);
+  --content-inventory-overlay-text-primary: var(--param-text_2);
+  --content-inventory-overlay-text-secondary: var(--param-text_3);
+  --control-brand-foreground: var(--param-accent_2);
   --control-critical-primary-background-active: #ac4c6e;
   --control-critical-primary-background-default: #ce6a8c;
   --control-critical-primary-background-hover: #bd5b7d;
   --control-critical-primary-border-active: #ffffff1a;
   --control-critical-primary-border-default: #ffffff1a;
   --control-critical-primary-border-hover: #ffffff1a;
-  --control-critical-primary-icon-active: #111114;
-  --control-critical-primary-icon-default: #111114;
-  --control-critical-primary-icon-hover: #111114;
-  --control-critical-primary-text-active: #111114;
-  --control-critical-primary-text-default: #111114;
-  --control-critical-primary-text-hover: #111114;
-  --control-critical-secondary-background-active: #62546d;
-  --control-critical-secondary-background-default: #261a2c;
-  --control-critical-secondary-background-hover: #38253f;
-  --control-critical-secondary-border-active: #c77dff1a;
-  --control-critical-secondary-border-default: #c77dff1a;
-  --control-critical-secondary-border-hover: #c77dff1a;
+  --control-critical-primary-icon-active: var(--param-bg_4);
+  --control-critical-primary-icon-default: var(--param-bg_4);
+  --control-critical-primary-icon-hover: var(--param-bg_4);
+  --control-critical-primary-text-active: var(--param-bg_4);
+  --control-critical-primary-text-default: var(--param-bg_4);
+  --control-critical-primary-text-hover: var(--param-bg_4);
+  --control-critical-secondary-background-active: var(--param-text_5);
+  --control-critical-secondary-background-default: var(--param-bg_2);
+  --control-critical-secondary-background-hover: var(--param-bg_1);
+  --control-critical-secondary-border-active: var(--param-border)1a;
+  --control-critical-secondary-border-default: var(--param-border)1a;
+  --control-critical-secondary-border-hover: var(--param-border)1a;
   --control-critical-secondary-icon-active: #df7a9b;
   --control-critical-secondary-icon-default: #df7a9b;
   --control-critical-secondary-icon-hover: #df7a9b;
   --control-critical-secondary-text-active: #df7a9b;
   --control-critical-secondary-text-default: #df7a9b;
   --control-critical-secondary-text-hover: #df7a9b;
-  --control-expressive-background-active: #c2b0d0;
-  --control-expressive-background-default: #f5effa;
-  --control-expressive-background-hover: #e4d2f2;
+  --control-expressive-background-active: var(--param-text_3);
+  --control-expressive-background-default: var(--param-text_1);
+  --control-expressive-background-hover: var(--param-text_2);
   --control-expressive-border-active: #ffffff1a;
   --control-expressive-border-default: #ffffff1a;
   --control-expressive-border-hover: #ffffff1a;
-  --control-expressive-icon-active: #111114;
-  --control-expressive-icon-default: #111114;
-  --control-expressive-icon-hover: #111114;
-  --control-expressive-text-active: #111114;
-  --control-expressive-text-default: #111114;
-  --control-expressive-text-hover: #111114;
-  --control-icon-only-background-active: #c77dff33;
-  --control-icon-only-background-hover: #c77dff1a;
-  --control-icon-only-border-active: #c77dff1a;
-  --control-icon-only-border-hover: #c77dff1a;
-  --control-icon-only-icon-active: #c2b0d0;
-  --control-icon-only-icon-default: #92809e;
-  --control-icon-only-icon-hover: #c2b0d0;
-  --control-overlay-primary-background-active: #c2b0d0;
-  --control-overlay-primary-background-default: #f5effa;
-  --control-overlay-primary-background-hover: #e4d2f2;
+  --control-expressive-icon-active: var(--param-bg_4);
+  --control-expressive-icon-default: var(--param-bg_4);
+  --control-expressive-icon-hover: var(--param-bg_4);
+  --control-expressive-text-active: var(--param-bg_4);
+  --control-expressive-text-default: var(--param-bg_4);
+  --control-expressive-text-hover: var(--param-bg_4);
+  --control-icon-only-background-active: var(--param-border)33;
+  --control-icon-only-background-hover: var(--param-border)1a;
+  --control-icon-only-border-active: var(--param-border)1a;
+  --control-icon-only-border-hover: var(--param-border)1a;
+  --control-icon-only-icon-active: var(--param-text_3);
+  --control-icon-only-icon-default: var(--param-text_4);
+  --control-icon-only-icon-hover: var(--param-text_3);
+  --control-overlay-primary-background-active: var(--param-text_3);
+  --control-overlay-primary-background-default: var(--param-text_1);
+  --control-overlay-primary-background-hover: var(--param-text_2);
   --control-overlay-primary-border-active: #ffffff1a;
   --control-overlay-primary-border-default: #ffffff1a;
   --control-overlay-primary-border-hover: #ffffff1a;
-  --control-overlay-primary-icon-active: #111114;
-  --control-overlay-primary-icon-default: #111114;
-  --control-overlay-primary-icon-hover: #111114;
-  --control-overlay-primary-text-active: #111114;
-  --control-overlay-primary-text-default: #111114;
-  --control-overlay-primary-text-hover: #111114;
+  --control-overlay-primary-icon-active: var(--param-bg_4);
+  --control-overlay-primary-icon-default: var(--param-bg_4);
+  --control-overlay-primary-icon-hover: var(--param-bg_4);
+  --control-overlay-primary-text-active: var(--param-bg_4);
+  --control-overlay-primary-text-default: var(--param-bg_4);
+  --control-overlay-primary-text-hover: var(--param-bg_4);
   --control-overlay-secondary-background-active: #00000066;
   --control-overlay-secondary-background-default: #00000080;
   --control-overlay-secondary-background-hover: #00000099;
-  --control-overlay-secondary-border-active: #c77dff1a;
-  --control-overlay-secondary-border-default: #c77dff1a;
-  --control-overlay-secondary-border-hover: #c77dff1a;
-  --control-overlay-secondary-icon-active: #c2b0d0;
-  --control-overlay-secondary-icon-default: #c2b0d0;
-  --control-overlay-secondary-icon-hover: #c2b0d0;
-  --control-overlay-secondary-text-active: #c2b0d0;
-  --control-overlay-secondary-text-default: #c2b0d0;
-  --control-overlay-secondary-text-hover: #c2b0d0;
-  --control-primary-background-active: #800080;
-  --control-primary-background-default: #a020c0;
-  --control-primary-background-hover: #9010a8;
+  --control-overlay-secondary-border-active: var(--param-border)1a;
+  --control-overlay-secondary-border-default: var(--param-border)1a;
+  --control-overlay-secondary-border-hover: var(--param-border)1a;
+  --control-overlay-secondary-icon-active: var(--param-text_3);
+  --control-overlay-secondary-icon-default: var(--param-text_3);
+  --control-overlay-secondary-icon-hover: var(--param-text_3);
+  --control-overlay-secondary-text-active: var(--param-text_3);
+  --control-overlay-secondary-text-default: var(--param-text_3);
+  --control-overlay-secondary-text-hover: var(--param-text_3);
+  --control-primary-background-active: var(--param-accent_5);
+  --control-primary-background-default: var(--param-accent_3);
+  --control-primary-background-hover: var(--param-accent_4);
   --control-primary-border-active: #ffffff1a;
   --control-primary-border-default: #ffffff1a;
   --control-primary-border-hover: #ffffff1a;
-  --control-primary-icon-active: #111114;
-  --control-primary-icon-default: #111114;
-  --control-primary-icon-hover: #111114;
-  --control-primary-text-active: #111114;
-  --control-primary-text-default: #111114;
-  --control-primary-text-hover: #111114;
-  --control-secondary-background-active: #62546d;
-  --control-secondary-background-default: #261a2c;
-  --control-secondary-background-hover: #38253f;
-  --control-secondary-border-active: #c77dff1a;
-  --control-secondary-border-default: #c77dff1a;
-  --control-secondary-border-hover: #c77dff1a;
-  --control-secondary-icon-active: #c2b0d0;
-  --control-secondary-icon-default: #c2b0d0;
-  --control-secondary-icon-hover: #c2b0d0;
-  --control-secondary-text-active: #c2b0d0;
-  --control-secondary-text-default: #c2b0d0;
-  --control-secondary-text-hover: #c2b0d0;
-  --datepicker-range-background-default: #c77dff66;
-  --datepicker-range-background-hover: #c77dff99;
-  --expressive-gradient-blue-start: #c77dff73;
-  --gradient-progress-pill-background: #62546d;
-  --home-background: #111114;
-  --icon-default: #92809e;
+  --control-primary-icon-active: var(--param-bg_4);
+  --control-primary-icon-default: var(--param-bg_4);
+  --control-primary-icon-hover: var(--param-bg_4);
+  --control-primary-text-active: var(--param-bg_4);
+  --control-primary-text-default: var(--param-bg_4);
+  --control-primary-text-hover: var(--param-bg_4);
+  --control-secondary-background-active: var(--param-text_5);
+  --control-secondary-background-default: var(--param-bg_2);
+  --control-secondary-background-hover: var(--param-bg_1);
+  --control-secondary-border-active: var(--param-border)1a;
+  --control-secondary-border-default: var(--param-border)1a;
+  --control-secondary-border-hover: var(--param-border)1a;
+  --control-secondary-icon-active: var(--param-text_3);
+  --control-secondary-icon-default: var(--param-text_3);
+  --control-secondary-icon-hover: var(--param-text_3);
+  --control-secondary-text-active: var(--param-text_3);
+  --control-secondary-text-default: var(--param-text_3);
+  --control-secondary-text-hover: var(--param-text_3);
+  --datepicker-range-background-default: var(--param-accent_2)66;
+  --datepicker-range-background-hover: var(--param-accent_2)99;
+  --expressive-gradient-blue-start: var(--param-accent_2)73;
+  --gradient-progress-pill-background: var(--param-text_5);
+  --home-background: var(--param-bg_4);
+  --icon-default: var(--param-text_4);
   --icon-feedback-critical: #f089aa;
   --icon-feedback-info: #49bfd9;
   --icon-feedback-positive: #4fc6a2;
   --icon-feedback-warning: #dcba5c;
-  --icon-link: #92809e;
-  --icon-muted: #92809e;
+  --icon-link: var(--param-text_4);
+  --icon-muted: var(--param-text_4);
   --icon-status-dnd: #df7a9b;
   --icon-status-idle: #cbaa4b;
-  --icon-status-offline: #92809e;
+  --icon-status-offline: var(--param-text_4);
   --icon-status-online: #3bb693;
-  --icon-strong: #c2b0d0;
-  --icon-subtle: #92809e;
+  --icon-strong: var(--param-text_3);
+  --icon-subtle: var(--param-text_4);
   --icon-voice-muted: #df7a9b;
-  --input-background-default: #19141d;
+  --input-background-default: var(--param-bg_3);
   --input-background-error-default: #df7a9b19;
-  --input-border-active: #c77dff;
-  --input-border-default: #c77dff1a;
+  --input-border-active: var(--param-accent_2);
+  --input-border-default: var(--param-border)1a;
   --input-border-error-default: #df7a9b;
-  --input-border-hover: #c77dff33;
-  --input-placeholder-text-default: #62546d;
-  --input-text-default: #c2b0d0;
-  --input-text-error-default: #c2b0d0;
-  --interactive-accent-background-hover: #c77dff;
-  --interactive-accent-background-selected: #c77dff;
-  --interactive-background-active: #c77dff33;
-  --interactive-background-hover: #c77dff1a;
-  --interactive-background-selected: #c77dff33;
-  --interactive-icon-active: #c2b0d0;
-  --interactive-icon-default: #92809e;
-  --interactive-icon-hover: #c2b0d0;
-  --interactive-muted: #62546d;
-  --interactive-text-active: #c2b0d0;
-  --interactive-text-default: #92809e;
-  --interactive-text-hover: #c2b0d0;
-  --mention-background: #c77dff19;
-  --mention-foreground: #e0b8ff;
-  --message-background-hover: #c77dff1a;
-  --message-highlight-background-default: #c77dff29;
-  --message-highlight-background-hover: #c77dff1f;
-  --mobile-legacy-button-secondary-border-default: #c77dff;
-  --mobile-voice-message-recording-lock-background-active: #c77dff;
-  --modal-background: #111114;
-  --modal-footer-background: #111114;
-  --nitro-tab-gradient-inner-ring: #c77dff80;
-  --nitro-tab-gradient-outer-ring: #c77dff00;
-  --notice-background-critical: #19141d;
+  --input-border-hover: var(--param-border)33;
+  --input-placeholder-text-default: var(--param-text_5);
+  --input-text-default: var(--param-text_3);
+  --input-text-error-default: var(--param-text_3);
+  --interactive-accent-background-hover: var(--param-accent_2);
+  --interactive-accent-background-selected: var(--param-accent_2);
+  --interactive-background-active: var(--param-border)33;
+  --interactive-background-hover: var(--param-border)1a;
+  --interactive-background-selected: var(--param-border)33;
+  --interactive-icon-active: var(--param-text_3);
+  --interactive-icon-default: var(--param-text_4);
+  --interactive-icon-hover: var(--param-text_3);
+  --interactive-muted: var(--param-text_5);
+  --interactive-text-active: var(--param-text_3);
+  --interactive-text-default: var(--param-text_4);
+  --interactive-text-hover: var(--param-text_3);
+  --mention-background: var(--param-accent_2)19;
+  --mention-foreground: var(--param-accent_1);
+  --message-background-hover: var(--param-border)1a;
+  --message-highlight-background-default: var(--param-accent_2)29;
+  --message-highlight-background-hover: var(--param-accent_2)1f;
+  --mobile-legacy-button-secondary-border-default: var(--param-accent_2);
+  --mobile-voice-message-recording-lock-background-active: var(--param-accent_2);
+  --modal-background: var(--param-bg_4);
+  --modal-footer-background: var(--param-bg_4);
+  --nitro-tab-gradient-inner-ring: var(--param-accent_2)80;
+  --nitro-tab-gradient-outer-ring: var(--param-accent_2)00;
+  --notice-background-critical: var(--param-bg_3);
   --notice-background-info: #1aa0b9;
   --notice-background-positive: #24a684;
   --notice-background-warning: #bb9b39;
-  --notice-text-critical: #111114;
-  --notice-text-info: #111114;
-  --notice-text-positive: #111114;
-  --notice-text-warning: #111114;
+  --notice-text-critical: var(--param-bg_4);
+  --notice-text-info: var(--param-bg_4);
+  --notice-text-positive: var(--param-bg_4);
+  --notice-text-warning: var(--param-bg_4);
   --polls-victor-fill: #3bb69319;
-  --polls-voted-fill: #c77dff19;
-  --progressbar-indicator-background: #c77dff;
-  --progressbar-track-background: #261a2c;
-  --quest-home-tab-gradient-blurple-center: #c77dff;
-  --quest-home-tab-gradient-blurple-inner: #c77dff80;
-  --quest-home-tab-gradient-blurple-outer: #c77dff00;
-  --quest-home-tab-gradient-indigo-center: #c77dff;
-  --radio-background-active: #38253f;
-  --radio-background-default: #261a2c;
-  --radio-background-hover: #38253f;
-  --radio-background-selected-default: #c77dff;
-  --radio-background-selected-hover: #a020c0;
-  --radio-border-active: #c77dff33;
-  --radio-border-default: #c77dff33;
-  --radio-border-hover: #c77dff33;
+  --polls-voted-fill: var(--param-accent_2)19;
+  --progressbar-indicator-background: var(--param-accent_2);
+  --progressbar-track-background: var(--param-bg_2);
+  --quest-home-tab-gradient-blurple-center: var(--param-accent_2);
+  --quest-home-tab-gradient-blurple-inner: var(--param-accent_2)80;
+  --quest-home-tab-gradient-blurple-outer: var(--param-accent_2)00;
+  --quest-home-tab-gradient-indigo-center: var(--param-accent_2);
+  --radio-background-active: var(--param-bg_1);
+  --radio-background-default: var(--param-bg_2);
+  --radio-background-hover: var(--param-bg_1);
+  --radio-background-selected-default: var(--param-accent_2);
+  --radio-background-selected-hover: var(--param-accent_3);
+  --radio-border-active: var(--param-border)33;
+  --radio-border-default: var(--param-border)33;
+  --radio-border-hover: var(--param-border)33;
   --radio-border-selected-default: #ffffff1a;
   --radio-border-selected-hover: #ffffff1a;
-  --radio-foreground-active: #c77dff;
-  --radio-thumb-background-active: #111114;
-  --reaction-background-active: #c77dff33;
-  --reaction-background-default: #c77dff1a;
-  --reaction-background-hover: #c77dff33;
-  --reaction-background-reacted-default: #c77dff33;
-  --reaction-background-reacted-hover: #c77dff4d;
-  --reaction-border-active: #c77dff33;
-  --reaction-border-default: #c77dff1a;
-  --reaction-border-hover: #c77dff1a;
-  --reaction-border-reacted-default: #c77dff;
-  --reaction-text-active: #e4d2f2;
-  --reaction-text-default: #c2b0d0;
-  --reaction-text-hover: #e4d2f2;
-  --reaction-text-reacted-default: #f5effa;
-  --redesign-input-control-selected: #c77dff;
-  --scrollbar-auto-thumb: #38253f;
+  --radio-foreground-active: var(--param-accent_2);
+  --radio-thumb-background-active: var(--param-bg_4);
+  --reaction-background-active: var(--param-border)33;
+  --reaction-background-default: var(--param-border)1a;
+  --reaction-background-hover: var(--param-border)33;
+  --reaction-background-reacted-default: var(--param-accent_2)33;
+  --reaction-background-reacted-hover: var(--param-accent_2)4d;
+  --reaction-border-active: var(--param-border)33;
+  --reaction-border-default: var(--param-border)1a;
+  --reaction-border-hover: var(--param-border)1a;
+  --reaction-border-reacted-default: var(--param-accent_2);
+  --reaction-text-active: var(--param-text_2);
+  --reaction-text-default: var(--param-text_3);
+  --reaction-text-hover: var(--param-text_2);
+  --reaction-text-reacted-default: var(--param-text_1);
+  --redesign-input-control-selected: var(--param-accent_2);
+  --scrollbar-auto-thumb: var(--param-bg_1);
   --scrollbar-auto-track: #00000000;
-  --scrollbar-thin-thumb: #38253f;
+  --scrollbar-thin-thumb: var(--param-bg_1);
   --scrollbar-thin-track: #00000000;
-  --slider-indicator-background: #c77dff;
-  --slider-track-background: #261a2c;
-  --spine-default: #62546d;
-  --standard-tab-gradient-center: #c77dff;
-  --standard-tab-gradient-inner-ring: #c77dff80;
-  --standard-tab-gradient-outer-ring: #c77dff00;
+  --slider-indicator-background: var(--param-accent_2);
+  --slider-track-background: var(--param-bg_2);
+  --spine-default: var(--param-text_5);
+  --standard-tab-gradient-center: var(--param-accent_2);
+  --standard-tab-gradient-inner-ring: var(--param-accent_2)80;
+  --standard-tab-gradient-outer-ring: var(--param-accent_2)00;
   --status-danger: #df7a9b;
   --status-online: #3bb693;
   --status-positive: #3bb693;
   --status-positive-background: #3bb693;
   --status-speaking: #3bb693;
   --status-warning: #cbaa4b;
-  --switch-background-default: #261a2c;
-  --switch-background-hover: #261a2c;
-  --switch-background-selected-default: #c77dff;
-  --switch-background-selected-hover: #c77dff;
-  --switch-border-default: #c77dff33;
-  --switch-border-hover: #c77dff;
-  --switch-border-selected-default: #c77dff1a;
-  --switch-border-selected-hover: #c77dff;
+  --switch-background-default: var(--param-bg_2);
+  --switch-background-hover: var(--param-bg_2);
+  --switch-background-selected-default: var(--param-accent_2);
+  --switch-background-selected-hover: var(--param-accent_2);
+  --switch-border-default: var(--param-border)33;
+  --switch-border-hover: var(--param-accent_2);
+  --switch-border-selected-default: var(--param-border)1a;
+  --switch-border-selected-hover: var(--param-accent_2);
   --switch-thumb-background-default: #ffffff;
   --switch-thumb-background-selected-default: #ffffff;
-  --switch-thumb-icon-active: #c77dff;
-  --text-brand: #e0b8ff;
-  --text-default: #c2b0d0;
+  --switch-thumb-icon-active: var(--param-accent_2);
+  --text-brand: var(--param-accent_1);
+  --text-default: var(--param-text_3);
   --text-feedback-critical: #f089aa;
-  --text-feedback-info: #e0b8ff;
+  --text-feedback-info: var(--param-accent_1);
   --text-feedback-positive: #4fc6a2;
   --text-feedback-warning: #dcba5c;
-  --text-link: #e0b8ff;
-  --text-muted: #92809e;
-  --text-overlay-light: #111114;
+  --text-link: var(--param-accent_1);
+  --text-muted: var(--param-text_4);
+  --text-overlay-light: var(--param-bg_4);
   --text-status-dnd: #df7a9b;
   --text-status-idle: #cbaa4b;
-  --text-status-offline: #92809e;
+  --text-status-offline: var(--param-text_4);
   --text-status-online: #3bb693;
-  --text-strong: #e4d2f2;
-  --text-subtle: #92809e;
-  --textbox-markdown-syntax: #92809e;
-  --togglebutton-background-selected: #c77dff29;
-  --togglebutton-background-selected-hover: #c77dff3d;
-  --togglebutton-border-active: #c77dffd6;
-  --togglebutton-border-selected: #c77dff;
-  --user-profile-background-hover: #c77dff1a;
-  --user-profile-border: #c77dff33;
-  --user-profile-note-background-focus: #111114;
-  --user-profile-overlay-background: #111114;
-  --user-profile-overlay-background-hover: #c77dff1a;
-  --user-profile-toolbar-background: #19141d;
-  --user-profile-toolbar-border: #c77dff33;
-  --white: #111114;
+  --text-strong: var(--param-text_2);
+  --text-subtle: var(--param-text_4);
+  --textbox-markdown-syntax: var(--param-text_4);
+  --togglebutton-background-selected: var(--param-accent_2)29;
+  --togglebutton-background-selected-hover: var(--param-accent_2)3d;
+  --togglebutton-border-active: var(--param-accent_2)d6;
+  --togglebutton-border-selected: var(--param-accent_2);
+  --user-profile-background-hover: var(--param-border)1a;
+  --user-profile-border: var(--param-border)33;
+  --user-profile-note-background-focus: var(--param-bg_4);
+  --user-profile-overlay-background: var(--param-bg_4);
+  --user-profile-overlay-background-hover: var(--param-border)1a;
+  --user-profile-toolbar-background: var(--param-bg_3);
+  --user-profile-toolbar-border: var(--param-border)33;
+  --white: var(--param-bg_4);
 }
 
 /* The palette the element rules use, under names no token has. */
 :root {
-  --system24-text-0: #111114;
-  --system24-text-1: #f5effa;
-  --system24-text-3: #c2b0d0;
-  --system24-text-5: #62546d;
-  --system24-bg-3: #19141d;
-  --system24-bg-4: #111114;
-  --system24-border: #c77dff33;
-  --system24-accent-2: #c77dff;
-  --system24-accent-3: #a020c0;
-  --system24-accent-4: #9010a8;
+  --system24-text-0: var(--param-bg_4);
+  --system24-text-1: var(--param-text_1);
+  --system24-text-3: var(--param-text_3);
+  --system24-text-5: var(--param-text_5);
+  --system24-bg-3: var(--param-bg_3);
+  --system24-bg-4: var(--param-bg_4);
+  --system24-border: var(--param-border)33;
+  --system24-accent-2: var(--param-accent_2);
+  --system24-accent-3: var(--param-accent_3);
+  --system24-accent-4: var(--param-accent_4);
 }
 
 /* The element rules. */
-/* Inter for Discord's interface; retain a native monospace face for code. */
-@font-face { font-family: "gg sans"; src: local("Inter"); }
-@font-face { font-family: "ABC Ginto Nord"; src: local("Inter"); }
-@font-face { font-family: "ABC Ginto Discord Nord"; src: local("Inter"); }
+@font-face { font-family: "IBM Plex Sans"; src: url("fonts/IBMPlexSans-Regular.ttf"); }
+@font-face { font-family: "IBM Plex Sans"; src: url("fonts/IBMPlexSans-Medium.ttf"); }
+@font-face { font-family: "gg sans"; src: local("IBM Plex Sans"); }
+@font-face { font-family: "gg sans mono"; src: local("IBM Plex Sans"); }
 
 /* Window backdrop: in system24 the gaps are the panels' own color, so only the borders separate them. */
 #workspace { background: var(--system24-bg-4); }
@@ -339,7 +357,6 @@
 /* The panel look: every region is its own square panel with a 2px outline that turns accent under the pointer. */
 #rail-nav > #rail,
 #sidebar-nav,
-#user-panels,
 #member-list-aside,
 #friends-tab-panel,
 #friends-active-now,
@@ -352,67 +369,106 @@
   border-radius: 0;
 }
 #rail-nav > #rail:hover,
-#sidebar-nav:hover,
-#user-panels:hover,
-#member-list-aside:hover,
-#friends-tab-panel:hover,
-#friends-active-now:hover,
 #dm-profile-aside:hover,
-#channel-header:hover,
-#friends-header:hover {
+#title-bar #inbox:hover {
   border-color: var(--system24-accent-2);
 }
+
+/* The outline of a panel with a label. GPUI paints a border over its element's children, and a label is one of them, so a real top border would run through the text. Here the outline is the panel's own background in the border color, showing under a clear border and above a first child that fills the rest, and the label cuts it. */
+#sidebar-nav,
+#friends-header,
+#friends-tab-panel,
+#friends-active-now,
+#channel-header,
+#member-list-aside {
+  background: var(--system24-border);
+  border-color: transparent;
+  border-top-width: 0;
+  padding-top: 2px;
+}
+#sidebar-nav::before,
+#friends-header::before,
+#friends-tab-panel::before,
+#friends-active-now::before,
+#channel-header::before,
+#member-list-aside::before {
+  content: "";
+  position: absolute;
+  inset: 2px 0 0 0;
+  background: var(--system24-bg-4);
+}
+#sidebar-nav:hover,
+#friends-header:hover,
+#friends-tab-panel:hover,
+#friends-active-now:hover,
+#channel-header:hover,
+#member-list-aside:hover { background: var(--system24-accent-2); }
 
 /* Square corners on everything else that is painted as a box (buttons, inputs, rows, badges, status dots): system24's "unrounding". */
 #root::box { border-radius: 0; }
 
 /* Empty the title bar (title, back/forward, help). The inbox button stays and becomes the right end of the channel header: the header stops 49px short with no right border, and the inbox button is a 49px panel with no left border placed there. (It cannot sit on top of a full-width header: the title bar is painted before the header, so the header would cover it.) */
-#title-bar > div:nth-child(2), #title-bar > div:nth-child(3), #title-bar #help-link { display: none; }
+#title-bar > div:nth-child(2), #title-bar > div:nth-child(3), #title-bar > div:nth-child(4) > div:nth-child(3) { display: none; }
 /* Its top is the body's (the title bar's height less the body's 20px pull, below), so it meets the header at any zoom. */
 #title-bar > div:nth-child(4) { top: 100%; margin-top: -20px; right: 12px; height: 49px; }
 #title-bar #inbox { border-left-width: 0; width: 49px; height: 49px; }
 #channel-header, #friends-header { border-right-width: 0; margin-right: 49px; }
 
-/* 12px around everything and between the rail and the rest. The title bar's 32px slot cannot be resized, so the body is pulled up under it to leave a 12px strip. */
-#app-body { padding-left: 12px; padding-right: 12px; padding-bottom: 12px; gap: 12px; margin-top: -20px; }
+/* 12px around everything and between the rail, the channel list and the content, which are one row. The title bar's 32px slot cannot be resized, so the body is pulled up under it to leave a 12px strip, and 10px more: Discord clips the channel list to its slot, so the list's panel starts 10px into it to keep its label whole, and the rail and the content come down the same 10px. */
+#app-body { padding-left: 12px; padding-right: 12px; padding-bottom: 12px; margin-top: -30px; }
 
 /* Server rail. Its slot ends 60px above the window bottom and cannot be made taller, so the panel is drawn on the inner element and stops 12px above the user panel. 24px at the top keeps the first icon clear of the traffic lights. */
-#rail-nav { padding-bottom: 13px; }
+#rail-nav { padding-top: 10px; padding-bottom: 4px; }
 #rail-nav > #rail { padding-top: 24px; }
+
+/* Its icons stand 12px off the panel's sides, as on the web. Discord lays every row out 72px wide from the inside of the panel's left border, so the rows are 64px (the icon's 40 and 12 twice) and the panel is those and its borders. `max-width` leaves the short divider alone. Discord starts an open folder's servers 12px left of its 48px box; here they start 8px left of it. */
+#rail-nav { width: 68px; }
+#rail-list > div, #rail-list > div > div:not([id]) { max-width: 64px; }
+#home, #guild, #folder, #rail-add, #rail-discover { width: 64px; }
+#folder-items { left: 4px; }
 
 /* The fade Discord draws at the bottom of the rail. */
 #rail-nav > div:nth-child(4) { display: none; }
 
-/* Channel sidebar. The unnamed frame around it loses Discord's own top-left border and gets room below for the user panel (59.5px, the input's height too, so the bottoms line up) and the 12px gap, and 12px to its right. */
-#app-body > div:nth-child(2) > div:nth-child(2) > div:nth-child(1) { border-width: 0; border-radius: 0; padding-bottom: 71.5px; margin-right: 12px; }
+/* Channel sidebar. Discord runs it to the bottom under its floating user panel with a height of its own, and clips it to that slot. As an absolute box inside the slot it stops where the rail does, above the user panel (60px, the input's height too, so the bottoms line up, and the 12px gap). Its slot starts 73px in whatever the rail's width, so 7px more leaves the 12px gap. Its width is whatever the user dragged it to; `width: auto` lets `right` apply. */
+#sidebar-nav { position: absolute; top: 10px; bottom: 72px; left: 7px; right: 0; width: auto; height: auto; }
 
-/* The channel list's width is whatever the user dragged it to; it is remembered as `sidebar` for the user panel's rule. */
-#sidebar-nav { measure-width: sidebar; }
+/* Discord's own frame around the channel list's slot: a border on its left and top, painted by #app-body itself, which would show in the gap. */
+#app-body > ::box { border-width: 0; }
+
 #sidebar-nav > #channels { padding-bottom: 0; }
 
 /* At the top of the list the header row is the fourth layer; this removes Discord's own light line along its top. */
 #sidebar-nav > div > div:nth-child(4) { border-top-width: 0; }
 
-/* User panel: under the rail and the channel list. Its width is 72 rail + 12 gap + the sidebar. */
-#user-panels { left: 12px; bottom: 12px; width: sidebar+84; }
+/* User panel: under the rail and the channel list, placed by Discord inside the body's padding. Discord sizes it from the channel list too, but ends it 16px short of the list. So the panel is drawn by an added first child, which reaches 16px further and follows the list when it is resized, in place of the frame Discord outlines it with; the account row widens the same 16px. The panel keeps a border of its own, unseen: Discord sizes the rail's slot from it. `:hover` goes on a container with an ID, so this frame has no hover border. */
+#user-panels { left: 0; bottom: 0; background: transparent; border: 2px solid transparent; }
+#user-panels::before { content: ""; position: absolute; inset: -2px -18px -2px -2px; background: var(--system24-bg-4); border: 2px solid var(--system24-border); border-radius: 0; }
 #user-panels > div:nth-child(1) { display: none; }
+#user-panels > #account-row { margin-right: -16px; }
 
-/* Content area: the two wrappers that painted one flat background become transparent, and the column holding the header and the chat row gets the 12px between them. */
-#app-body > div > div:not([id]):nth-child(1) { background: transparent; border-width: 0; }
-#app-body > div > div:not([id]):nth-child(1) > div:not([id]):nth-child(1) { background: transparent; gap: 12px; }
+/* Content area: the wrappers that painted one flat background become transparent; the outer one stands 12px off the channel list, and the column holding the header and the chat row gets the 12px between them. */
+#app-body > div > div:not([id]) { background: transparent; border-width: 0; margin-left: 12px; margin-top: 10px; }
+#app-body > div > div:not([id]) > div:not([id]):nth-child(1) { background: transparent; gap: 12px; }
 
-/* The member list and the DM profile stand 12px off the chat. */
-#side-panel-members, #side-panel-dm-profile { margin-left: 12px; }
+/* The DM profile stands 12px off the chat. */
+#side-panel-dm-profile { margin-left: 12px; }
 
-/* Chat and input as two panels (system24's "separated" chat bar). chat-pane is a column: the message list (child 2) becomes one panel and the input's wrapper (child 3), which Discord pulls 16px up over the list, sits 12px below it. Neither has an ID, so neither can have a hover border. */
+/* The member list's slot already stands 12px off the chat, and Discord sizes the panel 12px past the window's padding, which cut off its right border. `width: auto` lets the margin take it back. */
+#member-list-aside { width: auto; margin-right: 12px; }
+/* It also sits 10px lower than the chat, as the Friends header does. */
+#member-list-aside { margin-top: -10px; }
+
+/* Chat and input as two panels (system24's "separated" chat bar). chat-pane is a column: the message list (child 2) becomes one panel and the input's wrapper (child 3), which Discord pulls 16px up over the list, sits 12px below it. The list's panel has no ID, so it cannot have a hover border (`:hover` goes on a container with an ID); the input's is drawn on the box inside `#composer-area`, whose label then cuts its border. */
 #chat-pane > div:nth-child(2) { background: var(--system24-bg-4); border: 2px solid var(--system24-border); }
 #chat-pane > div:nth-child(3) { margin-top: 12px; }
 
 /* The message list ends 40px above its bottom to clear the overlapping input and the typing row; with the input outside, the typing row (24px) and a little air are enough. (A Mana layout node, not a container.) */
-#chat-rows > node:nth-child(1) { padding-bottom: 28px; }
+#chat-rows > node { padding-bottom: 28px; }
 #composer-area { padding: 0; }
-#composer-area > div:nth-child(4) { background: var(--system24-bg-4); border: 2px solid var(--system24-border); border-radius: 0; }
-#composer-area > div:nth-child(4) > div:nth-child(2) { background: var(--system24-bg-4); border-radius: 0; }
+/* The input's box is rendered by a component, which gives it no position: it is the container without an ID that is not the third child, the empty slot for the typing row. */
+#composer-area > div:not([id]):not(:nth-child(3)) { background: var(--system24-bg-4); border: 2px solid var(--system24-border); border-radius: 0; }
+#composer-area > div:not([id]):not(:nth-child(3)) > div:nth-child(2) { background: var(--system24-bg-4); border-radius: 0; }
 /* Discord's own 1px outline just inside the panel's, which doubled up into a lighter line along its inner edge. */
 #composer-area > ColorLayer::box { border-width: 0; }
 
@@ -421,23 +477,52 @@
 
 /* Friends page: header, people column and Active Now as panels. */
 #friends-main, #friends-main > div:nth-child(2) { background: transparent; }
-#friends-header { height: 49px; margin-bottom: 12px; }
+/* The Friends page brings 12px of its own on top of the content column's margin; this takes it back, and `width: auto` keeps its right edge at the inbox's. */
+#friends-main { margin-left: -12px; width: auto; }
+/* The Friends header sits 10px lower than the channel header, which the inbox button lines up with. */
+#friends-header { height: 49px; margin-top: -10px; margin-bottom: 12px; }
 #friends-active-now { margin-left: 12px; }
 
-/* Panel labels: system24's names on the panels' top borders, each on a patch of the background that cuts the border line. Every rule is a rectangle of its own, so each says all of it. A label is painted with its panel's border: only a named panel that has one can carry it, which leaves out the message list and the input. The server rail has none either: the window's traffic lights sit on that corner. */
-#sidebar-nav::after { content: "channels"; top: -8px; left: 8px; padding: 0 4px; line-height: 16px; background: var(--system24-bg-4); color: var(--system24-text-5); font-family: "Inter"; font-size: 12px; font-weight: 500; }
-#user-panels::after { content: "user"; top: -8px; left: 8px; padding: 0 4px; line-height: 16px; background: var(--system24-bg-4); color: var(--system24-text-5); font-family: "Inter"; font-size: 12px; font-weight: 500; }
-#friends-header::after { content: "friends"; top: -8px; left: 8px; padding: 0 4px; line-height: 16px; background: var(--system24-bg-4); color: var(--system24-text-5); font-family: "Inter"; font-size: 12px; font-weight: 500; }
-#friends-tab-panel::after { content: "list"; top: -8px; left: 8px; padding: 0 4px; line-height: 16px; background: var(--system24-bg-4); color: var(--system24-text-5); font-family: "Inter"; font-size: 12px; font-weight: 500; }
-#friends-active-now::after { content: "activity"; top: -8px; left: 8px; padding: 0 4px; line-height: 16px; background: var(--system24-bg-4); color: var(--system24-text-5); font-family: "Inter"; font-size: 12px; font-weight: 500; }
+/* Panel labels: system24's names on the panels' top borders, each on a patch of the background that cuts the line. A label is the last child of a container with an ID and stands 8px above and 8px right of the panel's corner: `left` counts from inside the side border, where the panel has one. They are a setting (`@param`). The server rail has none: the window's traffic lights sit on that corner. */
+#sidebar-nav::after,
+#user-panels::after,
+#friends-header::after,
+#friends-tab-panel::after,
+#friends-active-now::after,
+#channel-header::after,
+#member-list-aside::after,
+#chat-pane::after,
+#composer-area::after {
+  position: absolute;
+  top: -8px;
+  left: 8px;
+  padding: 0 4px;
+  background: var(--system24-bg-4);
+  opacity: var(--param-labels);
+  color: var(--system24-text-5);
+  font-family: "IBM Plex Sans";
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 16px;
+}
+#sidebar-nav::after,
+#friends-header::after,
+#friends-tab-panel::after,
+#friends-active-now::after,
+#channel-header::after,
+#member-list-aside::after { left: 6px; }
+#sidebar-nav::after { content: "channels"; }
+#user-panels::after { content: "user"; top: -10px; left: 6px; }
+#friends-header::after { content: "friends"; }
+#friends-tab-panel::after { content: "list"; }
+#friends-active-now::after { content: "activity"; }
+#channel-header::after { content: "channel"; }
+#member-list-aside::after { content: "members"; }
+#chat-pane::after { content: "chat"; }
+#composer-area::after { content: "input"; }
 
-/* The frames around the channel list and around the content cut what is inside them at their edges, which is where the top row's panels begin. Their labels reach 10px above. */
-#app-body > div:nth-child(2) > div:nth-child(2) > div:nth-child(1), #app-body > div > div:not([id]):nth-child(1), #app-body > div > div:not([id]):nth-child(1) > div:not([id]):nth-child(1) { overflow: visible; }
-
-#channel-header::after { content: "channel"; top: -8px; left: 8px; padding: 0 4px; line-height: 16px; background: var(--system24-bg-4); color: var(--system24-text-5); font-family: "Inter"; font-size: 12px; font-weight: 500; }
-#member-list-aside::after { content: "members"; top: -8px; left: 8px; padding: 0 4px; line-height: 16px; background: var(--system24-bg-4); color: var(--system24-text-5); font-family: "Inter"; font-size: 12px; font-weight: 500; }
-#chat-pane::after { content: "chat"; top: -8px; left: 8px; padding: 0 4px; line-height: 16px; background: var(--system24-bg-4); color: var(--system24-text-5); font-family: "Inter"; font-size: 12px; font-weight: 500; }
-#composer-area::after { content: "input"; top: -8px; left: 8px; padding: 0 4px; line-height: 16px; background: var(--system24-bg-4); color: var(--system24-text-5); font-family: "Inter"; font-size: 12px; font-weight: 500; }
+/* The row and the frames around the content cut what is inside them at their edges, which is where the top row's panels begin. Their labels reach 10px above. */
+#app-body > div, #app-body > div > div:not([id]), #app-body > div > div:not([id]) > div:not([id]):nth-child(1) { overflow: visible; }
 
 /* APP tag in the member list and OFFICIAL tag in the DM list: accent with dark text. */
 #member-app-tag, #dm-official { background: var(--system24-accent-2); color: var(--system24-text-0); }
